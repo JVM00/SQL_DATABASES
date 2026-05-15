@@ -1,1 +1,0 @@
-# StanfordOnline_SQL_DATABASES
